@@ -3,54 +3,54 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sitio oficial del artista</title>
+<title>Canal oficial del artista</title>
 <style>
-:root{--g1:#fbeaa8;--g2:#d9ae4b;--g3:#8a6420;--ink:#f4ead2;--soft:#bfae84;--bad:#ff9a9a;
+:root{--g1:#ff3434;--g2:#e62117;--g3:#b31217;--ink:#f1f1f1;--soft:#aaaaaa;--bad:#ff8b8b;
   --serif:"Didot","Bodoni MT","Playfair Display","Cormorant Garamond",Georgia,serif;--sans:ui-rounded,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{scroll-behavior:smooth;scroll-padding-top:110px}
-body{margin:0;color:var(--ink);font:16px/1.55 var(--sans);min-height:100dvh;background:radial-gradient(1200px 700px at 50% -10%,#4b1224,transparent 65%),repeating-linear-gradient(45deg,rgba(255,255,255,.018) 0 2px,transparent 2px 5px),linear-gradient(180deg,#14070c,#050204);background-attachment:fixed}
+body{margin:0;color:var(--ink);font:15px/1.55 var(--sans);min-height:100dvh;background:#0f0f0f}
 [hidden]{display:none!important}
 button,input,textarea,select{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--g1);outline-offset:2px}
 h1,h2,h3{font-family:var(--serif);margin:0;line-height:1.15}
-.gold{background:linear-gradient(180deg,var(--g1),var(--g2) 55%,var(--g3));-webkit-background-clip:text;background-clip:text;color:transparent}
-.top{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:10px 18px;background:linear-gradient(180deg,#2e0b17,#12050a);border-bottom:2px solid var(--g3);box-shadow:0 6px 18px rgba(0,0,0,.65),inset 0 -1px 0 rgba(255,230,150,.35)}
-.logo{font:700 22px var(--serif);flex:1;min-width:120px}
+.gold{color:#f1f1f1}
+.top{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:12px 4%;background:#0f0f0f;border-bottom:1px solid #272727}
+.logo{font:800 22px var(--sans);flex:1;min-width:120px;letter-spacing:-1px}
 .top nav{display:flex;gap:2px;overflow-x:auto;order:3;width:100%}
-.top nav a{color:var(--soft);text-decoration:none;padding:7px 12px;border-radius:10px;font-weight:700;font-size:14px;white-space:nowrap}
+.top nav a{color:#ddd;text-decoration:none;padding:8px 13px;border-radius:20px;font-weight:600;font-size:14px;white-space:nowrap;background:#272727}
 .top nav a:hover{color:var(--g1)}
 @media (min-width:760px){.top nav{order:0;width:auto}}
-.btn{border:1px solid #5e4412;border-radius:12px;padding:9px 16px;font-weight:700;font-size:14px;cursor:pointer;color:#2a1a04;background:linear-gradient(180deg,#fdf0b8,#e0b755 46%,#b88a2b 54%,#e9c970);text-shadow:0 1px 0 rgba(255,255,255,.5);box-shadow:inset 0 1px 0 #fff8d0,inset 0 -2px 3px rgba(90,55,5,.5),0 3px 6px rgba(0,0,0,.6)}
+.btn{border:0;border-radius:20px;padding:9px 16px;font-weight:700;font-size:14px;cursor:pointer;color:#fff;background:#272727;box-shadow:none}
 .btn:active{transform:translateY(1px);box-shadow:inset 0 2px 5px rgba(90,55,5,.7)}
-.btn.dark{color:var(--g1);text-shadow:none;background:linear-gradient(180deg,#3d1625,#1c0a11);border-color:#6b4f1d;box-shadow:inset 0 1px 0 rgba(255,230,150,.3),0 3px 6px rgba(0,0,0,.6)}
+.btn.dark{color:#f1f1f1;background:#272727;border:0;box-shadow:none}
 .btn.on{box-shadow:inset 0 3px 8px rgba(0,0,0,.75);filter:brightness(.9)}
 .btn.sm{padding:6px 12px;font-size:13px}.btn[disabled]{opacity:.6}
 .link{background:none;border:0;color:var(--g1);font-weight:700;cursor:pointer;padding:6px;text-decoration:underline}
-.leather{position:relative;background:linear-gradient(180deg,#2d1219,#190a10);border:1px solid #6b4f1d;border-radius:18px;box-shadow:inset 0 1px 0 rgba(255,230,150,.28),inset 0 -3px 8px rgba(0,0,0,.6),0 14px 30px rgba(0,0,0,.65)}
-.leather::after{content:"";position:absolute;inset:6px;border:1.5px dashed rgba(230,190,100,.26);border-radius:13px;pointer-events:none}
-.hero{max-width:860px;margin:0 auto;padding:54px 18px 30px;text-align:center}
-.hero h1{font-size:clamp(40px,9vw,78px);letter-spacing:.01em}
-.tag{color:var(--soft);letter-spacing:.28em;text-transform:uppercase;font-size:12px;margin:10px 0 0}
-.orn{height:2px;width:min(340px,70%);margin:20px auto;background:linear-gradient(90deg,transparent,var(--g2),transparent)}
+.leather{position:relative;background:#181818;border:1px solid #303030;border-radius:14px;box-shadow:none}
+.leather::after{display:none}
+.hero{max-width:1100px;margin:0 auto;padding:38px 18px 24px;text-align:left}
+.hero h1{font:800 clamp(30px,5vw,46px) var(--sans);letter-spacing:-1.5px}
+.tag{color:#aaa;letter-spacing:.04em;text-transform:none;font-size:14px;margin:8px 0 0}
+.orn{height:1px;width:100%;margin:18px 0;background:#303030}
 .about{white-space:pre-wrap;font-size:17px;color:var(--ink);opacity:.92}
 .fol{display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:22px}
 .fol span{color:var(--soft);font-size:14px}
-.sec{max-width:1100px;margin:0 auto;padding:30px 18px}
-.sec>h2{font-size:clamp(28px,5vw,40px);text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:24px;margin-top:20px}
+.sec{max-width:1500px;margin:0 auto;padding:24px 4%}
+.sec>h2{font:700 clamp(21px,3vw,26px) var(--sans);text-align:left}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:22px 16px;margin-top:20px}
 .hint{color:var(--soft);font-size:13px;margin:0}
-.post{padding:16px;display:flex;flex-direction:column;gap:10px;min-width:0}
-.frame{position:relative;aspect-ratio:16/9;border-radius:8px;background:#000 center/cover;border:3px solid var(--g2);cursor:pointer;box-shadow:0 0 0 2px var(--g3),0 0 0 6px #2a1a04,0 0 0 7px var(--g2),0 12px 24px rgba(0,0,0,.75)}
-.play{position:absolute;inset:0;margin:auto;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;color:#2a1a04;font-size:22px;padding-left:4px;background:radial-gradient(circle at 35% 30%,#fff3b0,#d9ae4b 55%,#8a6420);box-shadow:inset 0 -3px 5px rgba(90,55,5,.6),0 6px 14px rgba(0,0,0,.7)}
-.disc{position:relative;width:min(210px,72%);aspect-ratio:1;margin:6px auto 4px;border-radius:50%;background:radial-gradient(circle,#111 0 28%,transparent 28.5%),repeating-radial-gradient(circle,#0a0a0a 0 2px,#1d1d1d 2px 4px);box-shadow:0 12px 24px rgba(0,0,0,.8),inset 0 0 0 2px #3a3a3a}
-.disc i{position:absolute;inset:31%;border-radius:50%;background:#5a1a2e center/cover;border:3px solid #111}
-.disc::after{content:"";position:absolute;inset:48.5%;border-radius:50%;background:#050205}
+.post{padding:0;background:transparent;border:0;box-shadow:none;display:flex;flex-direction:column;gap:9px;min-width:0}
+.frame{position:relative;aspect-ratio:16/9;border-radius:12px;background:#222 center/cover;border:0;cursor:pointer;box-shadow:none}
+.play{position:absolute;inset:0;margin:auto;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:22px;padding-left:4px;background:rgba(0,0,0,.72);box-shadow:none}
+.disc{position:relative;width:100%;aspect-ratio:16/9;margin:0 0 4px;border-radius:12px;background:#222;box-shadow:none;overflow:hidden}
+.disc i{position:absolute;inset:0;border-radius:0;background:#222 center/cover;border:0}
+.disc::after{display:none}
 .disc.spin{animation:spin 5s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.disc.spin{animation:none}html{scroll-behavior:auto}}
-.post h3{font-size:22px}.meta{margin:0;color:var(--soft);font-size:13px}.desc{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
-audio{width:100%;height:40px}
+.post h3{font:650 16px/1.35 var(--sans);color:#f1f1f1}.meta{margin:0;color:#aaa;font-size:12px}.desc{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+audio{width:100%;height:38px;accent-color:#e62117}
 .lyr{margin:0;white-space:pre-wrap;font:inherit;line-height:1.7;max-height:0;overflow:hidden;transition:max-height .3s;color:var(--ink)}.lyr.open{max-height:1400px;margin-top:6px}
 .react{display:flex;gap:8px;flex-wrap:wrap}
 .cmts{display:flex;flex-direction:column;gap:8px}
@@ -77,7 +77,7 @@ dialog.wide{width:min(900px,calc(100% - 20px))}
 .seg{display:flex;gap:8px;flex-wrap:wrap}
 .fl{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid rgba(230,190,100,.15);font-size:14px;overflow-wrap:anywhere}
 .fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:15}
-.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:50;max-width:calc(100% - 24px);text-align:center;padding:11px 20px;border-radius:999px;font-weight:700;font-size:14px;color:var(--g1);background:#240b15;border:1px solid var(--g3);box-shadow:0 8px 20px rgba(0,0,0,.7)}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:50;max-width:calc(100% - 24px);text-align:center;padding:11px 20px;border-radius:10px;font-weight:600;font-size:14px;color:#fff;background:#303030;border:1px solid #444;box-shadow:0 8px 20px rgba(0,0,0,.5)}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/lamejs@1.2.1/lame.min.js"></script>
@@ -92,13 +92,12 @@ dialog.wide{width:min(900px,calc(100% - 20px))}
   <section class="hero" id="inicio">
     <h1 class="gold" id="hName">Artista</h1><p class="tag" id="hTag"></p><div class="orn"></div>
     <p class="about" id="hAbout"></p>
-    <div class="fol"><button class="btn" id="fBtn">Seguir</button><span id="fCount"></span></div>
   </section>
   <section class="sec" id="videos"><h2 class="gold">Videoclips</h2><div class="orn"></div><div class="grid" id="gVid"></div></section>
   <section class="sec" id="canciones"><h2 class="gold">Canciones y letras</h2><div class="orn"></div><div class="grid" id="gSong"></div></section>
   <section class="sec" id="contacto"><h2 class="gold">Contacto</h2><div class="orn"></div><div class="contact leather" id="ct"></div></section>
 </main>
-<footer>Todo lo que publico aquí también vive en Brisa, la comunidad de notas, instrumentales y canciones.</footer>
+<footer>Canal oficial · Videoclips, canciones y novedades.</footer>
 <button class="btn fab" id="admBtn" hidden>Panel del artista</button>
 <div class="toast" id="toast" hidden role="status"></div>
 
@@ -110,16 +109,12 @@ dialog.wide{width:min(900px,calc(100% - 20px))}
   <div class="row"><button class="btn dark" id="aCancel">Cerrar</button><button class="btn" id="aGo">Entrar</button></div>
   <button class="link" id="aSwap"></button></div></dialog>
 
-<dialog id="fdlg"><div class="sheet leather"><h2 class="gold">Seguir al artista</h2>
-  <p class="hint">Te enviaré un correo cada vez que suba un videoclip nuevo. Puedes dejar de seguir cuando quieras.</p>
-  <label>Correo donde quieres recibir los avisos<input type="email" id="fMail" autocomplete="email"></label>
-  <div class="err" id="fErr" role="alert"></div>
-  <div class="row"><button class="btn dark" id="fCancel">Cancelar</button><button class="btn" id="fGo">Seguir</button></div></div></dialog>
+
 
 <dialog id="vdlg" class="wide"><div class="sheet leather"><h2 class="gold" id="vTitle"></h2><div class="vbox" id="vBox"></div><div class="row"><button class="btn dark" id="vClose">Cerrar</button></div></div></dialog>
 
 <dialog id="adm" class="wide"><div class="sheet leather"><h2 class="gold">Panel del artista</h2>
-  <div class="seg"><button class="btn sm" data-p="pP">Publicar</button><button class="btn dark sm" data-p="pC">Contacto y descripción</button><button class="btn dark sm" data-p="pF">Seguidores y avisos</button></div>
+  <div class="seg"><button class="btn sm" data-p="pP">Publicar</button><button class="btn dark sm" data-p="pC">Contacto y descripción</button></div>
   <div id="pP" style="display:flex;flex-direction:column;gap:12px">
     <label>Tipo<select id="uK"><option value="video">Videoclip</option><option value="song">Canción</option></select></label>
     <label>Título<input type="text" id="uT" maxlength="60"></label>
@@ -131,8 +126,7 @@ dialog.wide{width:min(900px,calc(100% - 20px))}
     </div>
     <label id="uAud" hidden>Archivo de la canción (MP3, WAV, M4A, FLAC… se comprime a MP3)<input type="file" id="uAudio" accept=".mp3,.wav,.wave,.m4a,.aac,.ogg,.oga,.opus,.flac,.weba,.webm,.mp4,audio/*"></label>
     <label>Letra<textarea id="uL" rows="5" maxlength="20000"></textarea></label>
-    <label class="chk"><input type="checkbox" id="uN" checked>Avisar por correo a mis seguidores</label>
-    <p class="hint">Se publica aquí y en Brisa (en Brisa solo se muestra la portada del videoclip, con su descripción).</p>
+    <p class="hint">La publicación aparecerá en este sitio.</p>
     <div class="err" id="uErr" role="alert"></div><div class="row"><button class="btn" id="uGo">Publicar</button></div>
   </div>
   <div id="pC" hidden style="display:flex;flex-direction:column;gap:12px">
@@ -147,17 +141,9 @@ dialog.wide{width:min(900px,calc(100% - 20px))}
     <label>TikTok (enlace https://)<input type="text" id="sTk" maxlength="200"></label>
     <label>Spotify (enlace https://)<input type="text" id="sSp" maxlength="200"></label>
     <label>Otros datos (representante, ciudad…)<textarea id="sExtra" rows="3" maxlength="500"></textarea></label>
-    <label>Enlace público de este sitio (se usa en los correos y en Brisa)<input type="text" id="sUrl" maxlength="200" placeholder="https://tuusuario.github.io/artista/"></label>
+    <label>Enlace público de este sitio<input type="text" id="sUrl" maxlength="200" placeholder="https://tuusuario.github.io/artista/"></label>
     <div class="err" id="sErr" role="alert"></div><div class="row"><button class="btn" id="sSave">Guardar</button></div>
   </div>
-  <div id="pF" hidden style="display:flex;flex-direction:column;gap:12px">
-    <h3 class="gold" id="fTotal"></h3><div id="fList"></div>
-    <hr style="border:0;border-top:1px solid rgba(230,190,100,.25);width:100%">
-    <h3 class="gold">Envío de avisos (EmailJS)</h3>
-    <p class="hint">Crea una cuenta gratis en emailjs.com, conecta tu correo y crea una plantilla con “To Email” = {{to_email}}. Variables disponibles: {{artist}}, {{title}}, {{description}}, {{link}}, {{unsubscribe}}. Estos datos solo los puede leer tu cuenta de admin.</p>
-    <label>Service ID<input type="text" id="kS" maxlength="80"></label><label>Template ID<input type="text" id="kT" maxlength="80"></label><label>Public Key<input type="text" id="kK" maxlength="120"></label>
-    <div class="err" id="kErr" role="alert"></div>
-    <div class="row"><button class="btn dark" id="kTest">Enviarme un correo de prueba</button><button class="btn" id="kSave">Guardar</button></div>
   </div>
   <div class="row"><button class="btn dark" id="admClose">Cerrar</button></div></div></dialog>
 
@@ -169,7 +155,7 @@ const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=nu
 const fmt=t=>new Date(t).toLocaleDateString('es',{day:'numeric',month:'long',year:'numeric'});
 const plural=(n,a,b)=>n+' '+(n===1?a:b);
 const DEF_ABOUT='Brisa es una app web para escribir notas, guardar instrumentales y compartir canciones. Aquí publico mis videoclips, canciones y letras; todo lo que subo también aparece en Brisa, donde puedes escucharme, comentar y dar like.';
-const S={me:null,admin:false,set:{},feed:[],follow:null};
+const S={me:null,admin:false,set:{},feed:[]};
 let tt;const toast=m=>{const t=$('#toast');t.textContent=m;t.hidden=!m;clearTimeout(tt);if(m)tt=setTimeout(()=>t.hidden=true,5000)};
 const sig={};async function surl(p){if(!p)return'';if(sig[p])return sig[p];const r=await sb.storage.from('media').createSignedUrl(p,3600);return r.data?(sig[p]=r.data.signedUrl):''}
 const safeUrl=u=>/^https:\/\/\S+$/i.test(u||'')?u:'';
@@ -250,26 +236,15 @@ $('#aGo').onclick=async()=>{const e=$('#aMail').value.trim(),p=$('#aPass').value
   m.textContent='';$('#aPass').value='';$('#adlg').close()};
 $('#authBtn').onclick=()=>S.me?sb.auth.signOut():openAuth();
 async function setMe(u){
-  S.me=u;S.admin=false;S.follow=null;
+  S.me=u;S.admin=false;
   if(u){await sb.from('profiles').upsert({id:u.id,name:((u.user_metadata&&u.user_metadata.name)||'Anónimo').slice(0,40)},{ignoreDuplicates:true});
-    const [a,f]=await Promise.all([sb.rpc('is_admin'),sb.from('followers').select('email').eq('user_id',u.id).maybeSingle()]);S.admin=a.data===true;S.follow=f.data?f.data.email:null}
-  $('#authBtn').textContent=u?'Salir':'Entrar';$('#admBtn').hidden=!S.admin;paintFollow();loadFeed()}
-function paintFollow(){$('#fBtn').textContent=S.follow?'Siguiendo ✓':'Seguir';$('#fBtn').classList.toggle('on',!!S.follow)}
-async function countFollowers(){const r=await sb.rpc('follower_count');$('#fCount').textContent=r.error?'':plural(r.data||0,'seguidor','seguidores')}
-$('#fBtn').onclick=async()=>{
-  if(!S.me)return openAuth('Inicia sesión para seguir al artista.');
-  if(S.follow){if(!confirm('¿Dejar de seguir y de recibir avisos por correo?'))return;const r=await sb.from('followers').delete().eq('user_id',S.me.id);if(r.error)return toast(r.error.message);S.follow=null;paintFollow();countFollowers();return}
-  $('#fMail').value=S.me.email||'';$('#fErr').textContent='';$('#fdlg').showModal()};
-$('#fCancel').onclick=()=>$('#fdlg').close();
-$('#fGo').onclick=async()=>{const e=$('#fMail').value.trim();if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e))return $('#fErr').textContent='Escribe un correo válido.';
-  const r=await sb.from('followers').upsert({user_id:S.me.id,email:e});if(r.error)return $('#fErr').textContent=r.error.message;
-  S.follow=e;$('#fdlg').close();paintFollow();countFollowers();toast('Listo. Te avisaré por correo cuando suba un videoclip.')};
-
+    const a=await sb.rpc('is_admin');S.admin=a.data===true}
+  $('#authBtn').textContent=u?'Salir':'Entrar';$('#admBtn').hidden=!S.admin;loadFeed()}
 /* ===== panel del artista ===== */
-$('#admBtn').onclick=()=>{fillSettings();loadKeys();paintFollowers();pane('pP');$('#adm').showModal()};$('#admClose').onclick=()=>$('#adm').close();
-function pane(id){['pP','pC','pF'].forEach(k=>$('#'+k).hidden=k!==id);$$('#adm [data-p]').forEach(b=>b.classList.toggle('dark',b.dataset.p!==id))}
+$('#admBtn').onclick=()=>{fillSettings();pane('pP');$('#adm').showModal()};$('#admClose').onclick=()=>$('#adm').close();
+function pane(id){['pP','pC'].forEach(k=>$('#'+k).hidden=k!==id);$$('#adm [data-p]').forEach(b=>b.classList.toggle('dark',b.dataset.p!==id))}
 $$('#adm [data-p]').forEach(b=>b.onclick=()=>pane(b.dataset.p));
-function kindUi(){const v=$('#uK').value==='video';$('#uVid').hidden=!v;$('#uAud').hidden=v;$('#uN').checked=v;$('#uCoverHint').textContent=v?'(16:9, mínimo 1280×720, máx. 3840×2160, JPG o PNG)':'(cuadrada, mínimo 1400×1400, máx. 6000×6000, JPG o PNG)'}
+function kindUi(){const v=$('#uK').value==='video';$('#uVid').hidden=!v;$('#uAud').hidden=v;$('#uCoverHint').textContent=v?'(16:9, mínimo 1280×720, máx. 3840×2160, JPG o PNG)':'(cuadrada, mínimo 1400×1400, máx. 6000×6000, JPG o PNG)'}
 $('#uK').onchange=kindUi;kindUi();
 function loadImg(f){return new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=()=>rej(new Error('No se pudo leer la imagen.'));i.src=URL.createObjectURL(f)})}
 async function prepCover(f,kind){
@@ -312,7 +287,7 @@ $('#uGo').onclick=async()=>{
     const r=await sb.from('songs').insert({title,artist:(S.set.artist_name||(P[S.me.id]||{}).name||'Artista').slice(0,40),description:desc,lyrics:lyr,kind,source:'site',published:true,cover_path:cp,audio_path:ap,video_path:vp,video_url:vu}).select().single();
     if(r.error)throw r.error;row=r.data}catch(x){sb.storage.from('media').remove(paths);er.textContent=x.message}
   b.disabled=false;b.textContent='Publicar';
-  if(row){const n=$('#uN').checked;['uT','uD','uL','uYt'].forEach(k=>$('#'+k).value='');['uCover','uVideo','uAudio'].forEach(k=>$('#'+k).value='');toast('Publicado aquí y en Brisa.');loadFeed();if(n)notify(row)}};
+  if(row){['uT','uD','uL','uYt'].forEach(k=>$('#'+k).value='');['uCover','uVideo','uAudio'].forEach(k=>$('#'+k).value='');toast('Publicado correctamente.');loadFeed()}};
 
 /* contacto y descripción */
 const KEYS={artist_name:'sName',tagline:'sTag',about:'sAbout',contact_email:'sMail',contact_phone:'sPhone',whatsapp:'sWa',instagram:'sIg',youtube:'sYt',tiktok:'sTk',spotify:'sSp',extra:'sExtra',site_url:'sUrl'};
@@ -322,27 +297,9 @@ $('#sSave').onclick=async()=>{const rows=Object.entries(KEYS).map(([key,id])=>({
   const r=await sb.from('site_settings').upsert(rows.map(x=>({...x,updated_at:new Date().toISOString()})));
   if(r.error)return $('#sErr').textContent=r.error.message;$('#sErr').textContent='';rows.forEach(x=>S.set[x.key]=x.value);paintSite();toast('Datos guardados.')};
 
-/* seguidores y avisos */
-async function paintFollowers(){const r=await sb.from('followers').select('*').order('created_at',{ascending:false}),box=$('#fList');box.textContent='';
-  $('#fTotal').textContent=plural((r.data||[]).length,'seguidor','seguidores');
-  for(const f of r.data||[]){const d=el('div','fl');d.append(el('span','',f.email+' · '+fmt(f.created_at)));const x=el('button','btn dark sm','Quitar');x.onclick=async()=>{if(!confirm('¿Quitar a '+f.email+'?'))return;const q=await sb.from('followers').delete().eq('user_id',f.user_id);if(q.error)return toast(q.error.message);paintFollowers();countFollowers()};d.append(x);box.append(d)}}
-const secrets=async()=>{const r=await sb.from('site_secrets').select('*');return Object.fromEntries((r.data||[]).map(x=>[x.key,x.value]))};
-async function loadKeys(){const k=await secrets();$('#kS').value=k.emailjs_service||'';$('#kT').value=k.emailjs_template||'';$('#kK').value=k.emailjs_key||''}
-$('#kSave').onclick=async()=>{const r=await sb.from('site_secrets').upsert([{key:'emailjs_service',value:$('#kS').value.trim()},{key:'emailjs_template',value:$('#kT').value.trim()},{key:'emailjs_key',value:$('#kK').value.trim()}]);$('#kErr').textContent=r.error?r.error.message:'';if(!r.error)toast('Datos de envío guardados.')};
-async function sendMail(k,params){try{const r=await fetch('https://api.emailjs.com/api/v1.0/email/send',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({service_id:k.emailjs_service,template_id:k.emailjs_template,user_id:k.emailjs_key,template_params:params})});return r.ok}catch(e){return false}}
-const mailParams=(to,p)=>{const link=S.set.site_url||location.href.split('#')[0];return{to_email:to,artist:S.set.artist_name||'El artista',title:p.title,description:p.description||'',link,unsubscribe:link}};
-$('#kTest').onclick=async()=>{const k=await secrets();if(!k.emailjs_service||!k.emailjs_template||!k.emailjs_key)return $('#kErr').textContent='Guarda primero los tres datos.';
-  const ok=await sendMail(k,mailParams(S.me.email,{title:'Correo de prueba',description:'Si lo recibes, los avisos funcionan.'}));$('#kErr').textContent=ok?'':'No se pudo enviar. Revisa los datos y la plantilla en EmailJS.';if(ok)toast('Correo de prueba enviado a '+S.me.email)};
-async function notify(p){
-  const [k,fr]=await Promise.all([secrets(),sb.from('followers').select('email')]);
-  if(!k.emailjs_service||!k.emailjs_template||!k.emailjs_key)return toast('Publicado, pero sin avisos: configura EmailJS en “Seguidores y avisos”.');
-  const mails=[...new Set((fr.data||[]).map(x=>x.email.toLowerCase()))];if(!mails.length)return toast('Publicado. Aún no tienes seguidores a quienes avisar.');
-  let ok=0,bad=0;for(let i=0;i<mails.length;i++){toast('Enviando avisos '+(i+1)+' de '+mails.length+'… no cierres la página');(await sendMail(k,mailParams(mails[i],p)))?ok++:bad++;await new Promise(z=>setTimeout(z,1100))}
-  toast('Avisos enviados: '+ok+(bad?'. Con error: '+bad:''))}
-
 /* ===== inicio ===== */
 if(!sb){toast('No se pudo cargar Supabase. Revisa tu conexión.')}else{
-  loadSettings();countFollowers();
+  loadSettings();
   sb.auth.onAuthStateChange((ev,s)=>setTimeout(()=>setMe(s&&s.user||null),0));
 }
 </script>
